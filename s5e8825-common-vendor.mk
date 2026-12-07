@@ -124,7 +124,6 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.radio_manifest_2_34.xml \
     vendor.samsung.hardware.sehradio_manifest_2_34.xml \
     android.hardware.drm-service.widevine \
-    gps \
     gpsd \
     rild \
     vendor.samsung.hardware.gnss@2.1-service \
