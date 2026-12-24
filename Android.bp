@@ -425,29 +425,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libcryptx",
-    owner: "samsung",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcryptx.so",
-            ],
-            shared_libs: [
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libdpuhdr10p_8825",
     owner: "samsung",
     strip: {
@@ -1944,7 +1921,7 @@ cc_prebuilt_binary {
                 "libm",
                 "libandroid_net",
                 "libssl",
-                "libcryptx",
+                "libcrypto",
                 "libz",
                 "libdl",
                 "libc",

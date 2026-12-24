@@ -69,7 +69,6 @@ PRODUCT_PACKAGES += \
     lib_SoundAlive_SRC384_ver320 \
     lib_soundaliveresampler \
     libc++_shared \
-    libcryptx \
     libdpuhdr10p_8825 \
     libegis_fp_normal_sensor_test \
     libengmode_client \
